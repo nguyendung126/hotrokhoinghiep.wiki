@@ -40,4 +40,6 @@ NEXT STEP, sign the leasing MOU and pay deposit. The official leasing contract w
 – Enterprise registration certificates of lessor (if any), at least 03 notarized copies
 – Main leasing contract, in case you sign contract with 3rd party (if any), at least 03 notarized copies
 See more : 
+https://github.com/nguyendung126/hotrokhoinghiep/wiki/How-to-name-your-company-in-Vietnam
 
+https://github.com/nguyendung126/hotrokhoinghiep/wiki/Forms-of-business-in-Vietnam
